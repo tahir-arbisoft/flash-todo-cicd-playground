@@ -224,7 +224,7 @@ jobs:
           format: table
           severity: HIGH,CRITICAL
           ignore-unfixed: true
-          exit-code: '0'
+          exit-code: '1'
           # Cache the vuln DB to avoid hitting the GHCR rate limit for the DB image.
           cache: 'true'
 
