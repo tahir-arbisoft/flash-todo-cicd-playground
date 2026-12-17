@@ -139,7 +139,7 @@ jobs:
   # -----------------------------------------------------------------------
   build-and-push:
     name: build-and-push
-    needs: [lint]
+    needs: [lint,test]
     runs-on: ubuntu-latest
     permissions:
       contents: read         # checkout
