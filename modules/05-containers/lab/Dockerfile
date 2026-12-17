@@ -41,6 +41,7 @@ RUN --mount=type=cache,target=/root/.cache/pip \
 
 # --- Stage 2: runtime ----------------------------------------------------------
 FROM python:3.12-slim-bookworm AS runtime
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 
 # OCI metadata: traceability for scanners, registries, and CI.
 LABEL org.opencontainers.image.title="flask-todo" \
