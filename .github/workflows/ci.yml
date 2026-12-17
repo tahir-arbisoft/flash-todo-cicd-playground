@@ -139,11 +139,10 @@ jobs:
   # -----------------------------------------------------------------------
   build-and-push:
     name: build-and-push
-    needs: [lint, test]
+    needs: [lint,test]
     runs-on: ubuntu-latest
     permissions:
       contents: read         # checkout
-      packages: write        # push to GHCR
       id-token: write        # mint OIDC JWT for build provenance attestation
       attestations: write    # write the attestation back to the repo
     timeout-minutes: 20
