@@ -77,7 +77,7 @@ jobs:
         # Lints the Dockerfile from Module 05's lab.
         uses: hadolint/hadolint-action@54c9adbab1582c2ef04b2016b760714a4bfde3cf # v3.1.0
         with:
-          dockerfile: Dockerfile
+          dockerfile: modules/05-containers/lab/Dockerfile
           # Don't fail the whole build on info-level findings; warnings up.
           failure-threshold: warning
 
